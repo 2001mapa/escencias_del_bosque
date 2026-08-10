@@ -32,9 +32,14 @@ export default function CarritoDrawer() {
     mensaje += `\nTotal estimado: $${total.toLocaleString("es-CO")}`;
     
     const textoCodificado = encodeURIComponent(mensaje);
-    const numeroWhatsApp = "584246043812";
+    // const numeroWhatsApp = "584246043812";
     
-    window.open(`https://wa.me/${numeroWhatsApp}?text=${textoCodificado}`, '_blank');
+    // Modo Portfolio / Demo
+    alert(
+      "🚀 MODO DEMOSTRACIÓN\n\n" +
+      "En una tienda real, este botón abriría automáticamente el WhatsApp de tu negocio con el siguiente mensaje listo para enviar (ahorrando comisiones de pasarelas de pago):\n\n" +
+      mensaje
+    );
   };
 
   return (
